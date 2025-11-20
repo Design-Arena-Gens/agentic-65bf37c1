@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+.dark :root {
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.glass {
+  @apply rounded-2xl border border-white/20 bg-white/80 shadow-lg backdrop-blur dark:border-slate-700/60 dark:bg-slate-900/70;
+}
